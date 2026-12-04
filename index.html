@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PhylumQuest: ภารกิจไขรหัสไฟลัม</title>
+  <meta name="description" content="เกม 3 มิติ จำแนกสัตว์ 9 ไฟลัมด้วยกุญแจจำแนก สำหรับชีววิทยา ม.ปลาย" />
+  <meta name="theme-color" content="#1f5f4a" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/main-f5Zj-n2p.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-Cb_kpt8E.js">
+  <link rel="stylesheet" crossorigin href="./assets/config-D5et9R8x.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-CMhDP56x.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud" class="hidden">
+    <div class="tl"><div id="xp">🏅 0 XP</div><div id="combo"></div><div id="zoneName">ฐานสถานี</div></div>
+    <div class="tr"><div id="mission"><div class="m-title"></div><div class="m-prog"></div></div><div id="timer"></div></div>
+    <div id="banner"></div>
+    <div id="prompt"><div class="ring"></div><span></span></div>
+    <div class="bl"><canvas id="radar" width="180" height="180"></canvas></div>
+    <div id="zeo"><div class="zeo-face">🤖</div><div class="zeo-text"></div></div>
+    <div id="air"><span>💨 อากาศ</span><div class="bar"><i></i></div></div>
+    <div id="keys"><b>E</b> สแกน/ใช้ · <b>Tab</b> สมุด · <b>Q</b> ภารกิจ · <b>F</b> ไฟฉาย · <b>B</b> กลับฐาน · <b>Esc</b> ตั้งค่า</div>
+    <div id="toasts"></div>
+  </div>
+  <div id="touch">
+    <div class="stick"><div class="knob"></div></div>
+    <div class="tbtns">
+      <button data-key="KeyE" class="big">E<br><small>สแกน</small></button>
+      <button data-key="Space">⤒<br><small>ขึ้น</small></button>
+      <button data-key="ShiftLeft">⤓<br><small>ลง/วิ่ง</small></button>
+      <button data-key="KeyC">🐢<br><small>ย่อ</small></button>
+      <button data-key="Tab">📓</button>
+      <button data-key="KeyQ">🗺️</button>
+      <button data-key="KeyF">🔦</button>
+      <button data-key="Escape">⚙️</button>
+    </div>
+  </div>
+  <div id="screens"></div>
+  <noscript>ต้องเปิด JavaScript เพื่อเล่นเกมนี้</noscript>
+</body>
+</html>
