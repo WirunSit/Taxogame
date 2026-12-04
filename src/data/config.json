@@ -1,0 +1,15 @@
+{
+  "mode": "standard",
+  "modes": {
+    "standard": {"tutorial":180,"zoneA":540,"zoneB":360,"zoneC":540,"labField":120,"labFinal":180,"boss":240,"bossCount":6,"minPerPhylum":2},
+    "quick":    {"tutorial":120,"zoneA":360,"zoneB":360,"zoneC":360,"labField":90,"labFinal":150,"boss":180,"bossCount":4,"minPerPhylum":2}
+  },
+  "enableRotifera": true,
+  "showLeaderboard": true,
+  "language": "th",
+  "sheetsEndpoint": "https://script.google.com/macros/s/XXXX/exec",
+  "ranks": [0, 4000, 8000, 12000],
+  "rankNames": ["🌱 นักสำรวจฝึกหัด", "🔍 นักชีววิทยาภาคสนาม", "🧬 นักอนุกรมวิธาน", "👑 ปรมาจารย์ลินเนียส"],
+  "airSeconds": 90,
+  "rain": {"firstAt": 45, "every": 120, "duration": 50}
+}

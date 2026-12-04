@@ -1,0 +1,3 @@
+{ "name": "PhylumQuest: ภารกิจไขรหัสไฟลัม", "short_name": "PhylumQuest", "start_url": "./index.html", "display": "fullscreen",
+  "background_color": "#12352a", "theme_color": "#1f5f4a", "lang": "th",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
