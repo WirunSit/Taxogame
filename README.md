@@ -34,8 +34,20 @@ npm run dev
 
 ## 🚀 นำขึ้นเว็บ
 
-`npm run build` แล้วอัปโหลดทุกอย่างใน `dist/` ไปที่โฮสต์ไฟล์ static ใดก็ได้ (GitHub Pages, Netlify, Vercel, Firebase Hosting, เซิร์ฟเวอร์โรงเรียน)
-ใช้ path แบบสัมพัทธ์ (`base: './'`) จึงวางในโฟลเดอร์ย่อยได้ เช่น `https://ชื่อ.github.io/phylumquest/`
+**เว็บจริง (GitHub Pages)**
+- เกม: https://wirunsit.github.io/Taxogame/
+- แผงครู: https://wirunsit.github.io/Taxogame/teacher.html
+
+อัปเดตเว็บหลังแก้เกม (build แล้ว push `dist/` ขึ้น branch `gh-pages` ให้อัตโนมัติ รอประมาณ 1 นาที):
+
+```powershell
+npm.cmd run deploy
+```
+
+> ใช้ `npm.cmd` แทน `npm` ถ้า PowerShell ขึ้นว่า "running scripts is disabled on this system"
+
+จะใช้โฮสต์อื่นก็ได้: `npm run build` แล้วอัปโหลดทุกอย่างใน `dist/` ไปที่โฮสต์ไฟล์ static ใดก็ได้ (Netlify, Vercel, Firebase Hosting, เซิร์ฟเวอร์โรงเรียน)
+ใช้ path แบบสัมพัทธ์ (`base: './'`) จึงวางในโฟลเดอร์ย่อยได้
 
 > Service worker ทำงานเฉพาะบน `https://` หรือ `localhost`
 
